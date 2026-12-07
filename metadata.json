@@ -1,0 +1,6 @@
+{
+  "name": "The Real Juggle 3D",
+  "description": "Realistik 3D futbol topu jonglyoru oyunu — C++ / WebAssembly fizika mühərriki və Three.js 3D stadion qrafikası ilə.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
